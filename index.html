@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basic Arithmetic</title>
+</head>
+<body>
+  <h2>Basic Arithmetic in JavaScript</h2>
+  <div id="results"></div>
+
+  <script>
+    // Numbers
+    let a = 10;
+    let b = 5;
+
+    // Calculations
+    let addition = a + b;
+    let subtraction = a - b;
+    let multiplication = a * b;
+    let division = a / b;
+
+    // Display in console
+    console.log("Addition:", addition);
+    console.log("Subtraction:", subtraction);
+    console.log("Multiplication:", multiplication);
+    console.log("Division:", division);
+
+    // Display on webpage
+    let resultsDiv = document.getElementById("results");
+    resultsDiv.innerHTML = `
+      <p>Addition: ${addition}</p>
+      <p>Subtraction: ${subtraction}</p>
+      <p>Multiplication: ${multiplication}</p>
+      <p>Division: ${division}</p>
+    `;
+  </script>
+</body>
+</html>
